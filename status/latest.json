@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-11-24T00:22:10.798737Z",
-  "downloaded_bytes": 398460370,
-  "elapsed_seconds": 62.63,
+  "checked_at": "2026-12-01T03:17:14.984017Z",
+  "downloaded_bytes": 397131422,
+  "elapsed_seconds": 70.74,
   "packs": [
     {
-      "commit": "2a3f86ef16df1dfea17af3f6b3e1e34671923470",
+      "commit": "3116b18e0d7e25a6fb4f07d42ddbf87c2223e7f0",
       "repo": "Writerslogic/onrecord-san-diego-money",
       "status": "published",
-      "updated_sources": 1
+      "updated_sources": 3
     },
     {
       "commit": null,
@@ -23,7 +23,7 @@
       "updated_sources": 0
     },
     {
-      "commit": "87fc95ce0def019a52a7d44b284ccdbeef805de3",
+      "commit": "465fb252e0b5efa864832d8090e30de0b1bcd0b1",
       "discovery_warning": "Publisher crawling policy disallows retrieval",
       "repo": "Writerslogic/onrecord-ca-housing",
       "status": "published",
@@ -42,16 +42,16 @@
       "updated_sources": 0
     },
     {
-      "commit": "99d61b8d9cb732a7179b684b468aaa18ec57b293",
+      "commit": null,
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "published",
-      "updated_sources": 2
+      "status": "no_updates",
+      "updated_sources": 0
     },
     {
-      "commit": "3933e977270ca57cb3ae71a73e8c4b4f8249c107",
+      "commit": "a78c3e75e778a9df1319b99d509a34ba7cd343d7",
       "repo": "Writerslogic/onrecord-san-diego-snapshots",
       "status": "published",
-      "updated_sources": 4
+      "updated_sources": 3
     },
     {
       "commit": null,
@@ -63,115 +63,130 @@
   "publication_requested": true,
   "sources": [
     {
+      "bytes": 38081,
       "repo": "Writerslogic/onrecord-san-diego-money",
-      "snapshot_sha256": "9ff7cb4f02c5676960b39813a0d644eb3365de5180765d5adf3f7ca5badb4dce",
-      "status": "publisher_not_modified",
+      "sha256": "9ff7cb4f02c5676960b39813a0d644eb3365de5180765d5adf3f7ca5badb4dce",
+      "status": "bytes_unchanged",
       "table": "budget_funds",
       "url": "https://seshat.datasd.org/funds_city_budget/budget_reference_funds_datasd.csv"
     },
     {
+      "bytes": 92285,
       "repo": "Writerslogic/onrecord-san-diego-money",
-      "snapshot_sha256": "d2151cfc77f00139c7f8f47711a45323165e0f6bba413217c0493f1e2e1af7a1",
-      "status": "publisher_not_modified",
+      "sha256": "7261b260f0a69f32d02ea4acea6d6840d504f534bdf7cea2bb3e394749c69305",
+      "status": "validated_update",
       "table": "city_parcels",
       "url": "https://seshat.datasd.org/city_owned_properties_parcels/city_property_parcels_datasd.csv"
     },
     {
-      "bytes": 154951,
+      "bytes": 155067,
       "repo": "Writerslogic/onrecord-san-diego-money",
-      "sha256": "156f16a27f2937b991392b889dc8291f76dd910fa17ae6be6b5bdbd0dbd143bf",
+      "sha256": "49e4a3dad7a08b2b54eff38c44bcccb450f47748681db1194ac872c23130f695",
       "status": "validated_update",
       "table": "city_leases",
       "url": "https://seshat.datasd.org/city_owned_properties_leases/city_property_leases_datasd.csv"
     },
     {
+      "bytes": 194159,
       "repo": "Writerslogic/onrecord-san-diego-money",
-      "snapshot_sha256": "6a66ca1c680a11fbd3337beeafb4851cc9f3fc73e5a875108d1b5512d7204828",
-      "status": "publisher_not_modified",
+      "sha256": "6a66ca1c680a11fbd3337beeafb4851cc9f3fc73e5a875108d1b5512d7204828",
+      "status": "bytes_unchanged",
       "table": "budget_accounts",
       "url": "https://seshat.datasd.org/accounts_city_budget/budget_reference_accounts_datasd.csv"
     },
     {
+      "bytes": 327298,
       "repo": "Writerslogic/onrecord-san-diego-money",
-      "snapshot_sha256": "1874377ce0c49bb0127b3ce41809a1f98752dc07ec0589ac3276147d04e25d61",
-      "status": "publisher_not_modified",
+      "sha256": "1874377ce0c49bb0127b3ce41809a1f98752dc07ec0589ac3276147d04e25d61",
+      "status": "bytes_unchanged",
       "table": "capital_budget",
       "url": "https://seshat.datasd.org/cip_fy_budget/budget_capital_fy_datasd.csv"
     },
     {
+      "bytes": 353307,
       "repo": "Writerslogic/onrecord-san-diego-money",
-      "snapshot_sha256": "fa3bfecc363f23cf7380484778b687f34641b9df76e91a0e467affcf12fe04d6",
-      "status": "publisher_not_modified",
+      "sha256": "fa3bfecc363f23cf7380484778b687f34641b9df76e91a0e467affcf12fe04d6",
+      "status": "bytes_unchanged",
       "table": "budget_departments",
       "url": "https://seshat.datasd.org/departments_city_budget/budget_reference_depts_datasd.csv"
     },
     {
+      "bytes": 882880,
       "repo": "Writerslogic/onrecord-san-diego-money",
-      "snapshot_sha256": "dc776b34b1b303b6e0930dfba5c69b01df9c6b6410eec8c43a11d1d8373c370a",
-      "status": "publisher_not_modified",
+      "sha256": "b26e44d48145379307797a91782aa5a1b06ffacffd244a07c554a3dd82fd1ecf",
+      "status": "validated_update",
       "table": "city_properties",
       "url": "https://seshat.datasd.org/city_owned_properties/city_property_details_datasd.csv"
     },
     {
+      "bytes": 63825383,
       "repo": "Writerslogic/onrecord-san-diego-money",
-      "snapshot_sha256": "4ad8a734cb351a7ccae7939ea9c8076cf7e30a4d4f2a8c10f45852cb042c5fe5",
-      "status": "publisher_not_modified",
+      "sha256": "4ad8a734cb351a7ccae7939ea9c8076cf7e30a4d4f2a8c10f45852cb042c5fe5",
+      "status": "bytes_unchanged",
       "table": "budget_adopted",
       "url": "https://seshat.datasd.org/operating_budget/budget_operating_datasd.csv"
     },
     {
+      "bytes": 66116235,
       "repo": "Writerslogic/onrecord-san-diego-money",
-      "snapshot_sha256": "872c99403fad3d6f8dc92018ea0da1afb66d36094f397b8c681d5842bb18afe2",
-      "status": "publisher_not_modified",
+      "sha256": "872c99403fad3d6f8dc92018ea0da1afb66d36094f397b8c681d5842bb18afe2",
+      "status": "bytes_unchanged",
       "table": "capital_actuals",
       "url": "https://seshat.datasd.org/cip_fy_actuals/actuals_capital_fy_datasd.csv"
     },
     {
+      "bytes": 69104357,
       "repo": "Writerslogic/onrecord-san-diego-money",
-      "snapshot_sha256": "53cfc7488c40c2d3b654c64ba8599bc11a4086fa5efe403371c38eff78dd2143",
-      "status": "publisher_not_modified",
+      "sha256": "53cfc7488c40c2d3b654c64ba8599bc11a4086fa5efe403371c38eff78dd2143",
+      "status": "bytes_unchanged",
       "table": "budget_actuals",
       "url": "https://seshat.datasd.org/operating_actuals/actuals_operating_datasd.csv"
     },
     {
+      "bytes": 3156,
       "repo": "Writerslogic/onrecord-ca-homelessness-system",
-      "snapshot_sha256": "9abd5aaae58e671861726d95b43645ec705be08e992071f214b0451a5f377e8f",
-      "status": "publisher_not_modified",
+      "sha256": "9abd5aaae58e671861726d95b43645ec705be08e992071f214b0451a5f377e8f",
+      "status": "bytes_unchanged",
       "table": "cal_ich_system_performance_measures_dictionary",
       "url": "https://data.ca.gov/dataset/d3f9ca4d-3e60-434b-9fa3-91ee0befd34d/resource/fd4ff7c8-a54a-4af2-9a13-03a8fdcc9b22/download/ca-spms-data-dictionary.csv"
     },
     {
+      "bytes": 7553,
       "repo": "Writerslogic/onrecord-ca-homelessness-system",
-      "snapshot_sha256": "cf70420a2b3ec356a3db0e6057667401bfcd2b4ebd1a42c87d8a73dccbdcf015",
-      "status": "publisher_not_modified",
+      "sha256": "cf70420a2b3ec356a3db0e6057667401bfcd2b4ebd1a42c87d8a73dccbdcf015",
+      "status": "bytes_unchanged",
       "table": "cal_ich_demographics_veteran",
       "url": "https://data.ca.gov/dataset/c7ed1ae4-4f93-4fc7-b603-3cd07a55d862/resource/90731a7d-3e33-4d45-9bde-1b0fd65c51cb/download/opendataportalcalendaryearveteran.csv"
     },
     {
+      "bytes": 7995,
       "repo": "Writerslogic/onrecord-ca-homelessness-system",
-      "snapshot_sha256": "a3294873f829541d08190b6f91d7d0b32df0a05e893cae2530380819851f4703",
-      "status": "publisher_not_modified",
+      "sha256": "a3294873f829541d08190b6f91d7d0b32df0a05e893cae2530380819851f4703",
+      "status": "bytes_unchanged",
       "table": "cal_ich_demographics_disability",
       "url": "https://data.ca.gov/dataset/c7ed1ae4-4f93-4fc7-b603-3cd07a55d862/resource/15c6f222-56d9-4184-97cd-fca6923f2474/download/opendataportalcalendaryeardis.csv"
     },
     {
+      "bytes": 25975,
       "repo": "Writerslogic/onrecord-ca-homelessness-system",
-      "snapshot_sha256": "d2cfc0ee93b161d45e5360d9f974d0dc9661d0e5e527f3d03c52091751da268d",
-      "status": "publisher_not_modified",
+      "sha256": "d2cfc0ee93b161d45e5360d9f974d0dc9661d0e5e527f3d03c52091751da268d",
+      "status": "bytes_unchanged",
       "table": "ca_system_performance_measures",
       "url": "https://publish.data.ca.gov/dataset/d3f9ca4d-3e60-434b-9fa3-91ee0befd34d/resource/e02178d9-1d34-4798-9979-f50af9f1742e/download/ca-spms-prior-years-and-last-twelve-months-cy2025.csv"
     },
     {
+      "bytes": 59943,
       "repo": "Writerslogic/onrecord-ca-homelessness-system",
-      "snapshot_sha256": "dfea678cbdf49987adcd368622dc75bf251e1f121839e677c33aa8bc7b833b59",
-      "status": "publisher_not_modified",
+      "sha256": "dfea678cbdf49987adcd368622dc75bf251e1f121839e677c33aa8bc7b833b59",
+      "status": "bytes_unchanged",
       "table": "cal_ich_demographics_gender",
       "url": "https://data.ca.gov/dataset/c7ed1ae4-4f93-4fc7-b603-3cd07a55d862/resource/57142555-f2da-462f-a999-d44abf0af69c/download/opendataportalcalendaryeargender.csv"
     },
     {
+      "bytes": 84331,
       "repo": "Writerslogic/onrecord-ca-homelessness-system",
-      "snapshot_sha256": "1a5295b9c35f047f5490baf5b741e699977f8a598dc89fe395e694067dba8b64",
-      "status": "publisher_not_modified",
+      "sha256": "1a5295b9c35f047f5490baf5b741e699977f8a598dc89fe395e694067dba8b64",
+      "status": "bytes_unchanged",
       "table": "cal_ich_help_act_goals",
       "url": "https://data.ca.gov/dataset/5e227cbe-2a16-4ce1-98e1-95493bc6249f/resource/d6185fe2-9002-4b1e-9c3c-c1a89f0e6816/download/help-act-goals-statewide-and-by-coc.csv"
     },
@@ -183,23 +198,26 @@
       "url": "https://www.hcd.ca.gov/sites/default/files/docs/grants-and-funding/calich/erf-all-rounds-encampment-projections-and-status.xlsx"
     },
     {
+      "bytes": 174979,
       "repo": "Writerslogic/onrecord-ca-homelessness-system",
-      "snapshot_sha256": "e5901cb1d7e7188904ce3eaa5f7c3cfae3119aab4528f9c72489b7244e846093",
-      "status": "publisher_not_modified",
+      "sha256": "e5901cb1d7e7188904ce3eaa5f7c3cfae3119aab4528f9c72489b7244e846093",
+      "status": "bytes_unchanged",
       "table": "cal_ich_demographics_age",
       "url": "https://data.ca.gov/dataset/c7ed1ae4-4f93-4fc7-b603-3cd07a55d862/resource/b1a5ae24-5842-425c-b56c-aa90f8f1c767/download/opendataportalcalendaryearage.csv"
     },
     {
+      "bytes": 182730,
       "repo": "Writerslogic/onrecord-ca-homelessness-system",
-      "snapshot_sha256": "fd9fde0e91fe0f4565b4ecad18d6dff7454d596186e3d2c351f91978cb296c47",
-      "status": "publisher_not_modified",
+      "sha256": "fd9fde0e91fe0f4565b4ecad18d6dff7454d596186e3d2c351f91978cb296c47",
+      "status": "bytes_unchanged",
       "table": "cal_ich_racial_disparities",
       "url": "https://data.ca.gov/dataset/c7ed1ae4-4f93-4fc7-b603-3cd07a55d862/resource/a79a1bfe-71a7-47f7-8c52-febb43aa4973/download/opendataportalcalendaryearracialdis.csv"
     },
     {
+      "bytes": 499075,
       "repo": "Writerslogic/onrecord-ca-homelessness-system",
-      "snapshot_sha256": "99d2acafc122eca6efb668b0b352d2b06b9b0de25059d5986a3ed7af8234f9dd",
-      "status": "publisher_not_modified",
+      "sha256": "99d2acafc122eca6efb668b0b352d2b06b9b0de25059d5986a3ed7af8234f9dd",
+      "status": "bytes_unchanged",
       "table": "cal_ich_demographics_race",
       "url": "https://data.ca.gov/dataset/c7ed1ae4-4f93-4fc7-b603-3cd07a55d862/resource/b7ce1242-0e33-44c8-b561-4c34c5e78312/download/opendataportalcalendaryearrace.csv"
     },
@@ -211,72 +229,85 @@
       "url": "https://files.hudexchange.info/resources/documents/System-Performance-Measures-Data.xlsx"
     },
     {
-      "bytes": 17889720,
+      "bytes": 18166175,
       "reason": "Repository growth budget reached",
       "repo": "Writerslogic/onrecord-san-diego-capacity",
-      "sha256": "577aa860246dd9dde9b5e6e96133e7f60f3e18687b2a45795ec567c3f248b7ad",
+      "sha256": "bc1c9ba6bd3deb4285372274c9c5580597f9d8306aa0271efbc368bfba700c34",
       "status": "budget_deferred",
       "table": "approvals_closed",
       "url": "https://seshat.datasd.org/development_permits/approvals_closed_2026_datasd.csv"
     },
     {
+      "bytes": 17530809,
       "repo": "Writerslogic/onrecord-san-diego-capacity",
-      "status": "historical_recheck_next_month",
+      "sha256": "9cef4733e94fd5490914c9ea4c2da87f17a54b15ed05410634fb6f2c5fc743d4",
+      "status": "bytes_unchanged",
       "table": "approvals_closed",
       "url": "https://seshat.datasd.org/development_permits/approvals_closed_2024_datasd.csv"
     },
     {
+      "bytes": 17190084,
+      "reason": "Repository growth budget reached",
       "repo": "Writerslogic/onrecord-san-diego-capacity",
-      "status": "historical_recheck_next_month",
+      "sha256": "6f01c47f93f6ab56aee8f8136f379cb22d3a85613cc2dd56a18b945ae708f0bd",
+      "status": "budget_deferred",
       "table": "approvals_closed",
       "url": "https://seshat.datasd.org/development_permits/approvals_closed_2025_datasd.csv"
     },
     {
-      "bytes": 23843477,
+      "bytes": 24188856,
       "reason": "Repository growth budget reached",
       "repo": "Writerslogic/onrecord-san-diego-capacity",
-      "sha256": "0d1caafd12cecdf0331821d553bb34343f478a5e9d302af88bbcfe44e9d744ab",
+      "sha256": "ea5584ca480181c8ad3d7370b330e1bbc478efe82c51b2d267f0952d5a4320ec",
       "status": "budget_deferred",
       "table": "approvals_issued",
       "url": "https://seshat.datasd.org/development_permits/approvals_issued_2026_datasd.csv"
     },
     {
-      "bytes": 27270223,
+      "bytes": 27797685,
       "reason": "Repository growth budget reached",
       "repo": "Writerslogic/onrecord-san-diego-capacity",
-      "sha256": "af3b3f9180633d3327df2fcee95bd5b1cf7cbcb4088084f6a967bfbab85c233f",
+      "sha256": "ae09393b2d77501d2e90228e175133d896ab544e23515568daa7e8cac3e220b6",
       "status": "budget_deferred",
       "table": "approvals_created",
       "url": "https://seshat.datasd.org/development_permits/approvals_created_2026_datasd.csv"
     },
     {
+      "bytes": 28897173,
       "repo": "Writerslogic/onrecord-san-diego-capacity",
-      "status": "historical_recheck_next_month",
+      "sha256": "cf83a4dab401c41f65a513e3e88137d4657278afab7d6d6b79b3edf8d544bb7c",
+      "status": "bytes_unchanged",
       "table": "approvals_issued",
       "url": "https://seshat.datasd.org/development_permits/approvals_issued_2024_datasd.csv"
     },
     {
+      "bytes": 26095698,
+      "reason": "Repository growth budget reached",
       "repo": "Writerslogic/onrecord-san-diego-capacity",
-      "status": "historical_recheck_next_month",
+      "sha256": "f65da26de21e895232e3da940497a04bef8435f48f6ad0cb8b1bf091feddab62",
+      "status": "budget_deferred",
       "table": "approvals_issued",
       "url": "https://seshat.datasd.org/development_permits/approvals_issued_2025_datasd.csv"
     },
     {
+      "bytes": 32756623,
       "repo": "Writerslogic/onrecord-san-diego-capacity",
-      "status": "historical_recheck_next_month",
+      "sha256": "4dfeb05e4307cc96ef7dad6db1ec291c0411d8724ca2effcb8f745a90d8c62b2",
+      "status": "bytes_unchanged",
       "table": "approvals_created",
       "url": "https://seshat.datasd.org/development_permits/approvals_created_2024_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-capacity",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "approvals_created",
       "url": "https://seshat.datasd.org/development_permits/approvals_created_2025_datasd.csv"
     },
     {
       "bytes": 44476,
       "repo": "Writerslogic/onrecord-ca-housing",
-      "sha256": "bbbf76d0dd9785609295b001e7cbcfe5c5c2b8ae5f0613db8d1b6450d91e797e",
+      "sha256": "07a678cf1b6ff66086e67148151ebc43cc13d5913bd8d1b09a7e27f792cb33f3",
       "status": "validated_update",
       "table": "rhna_progress_5th_cycle",
       "url": "https://publish.data.ca.gov/dataset/ff082e96-72f7-4443-9747-8b8dadc15671/resource/cff0bc49-dd85-43a1-b1d5-1cfa7cf1ae22/download/rhna_progress_5.csv"
@@ -284,25 +315,21 @@
     {
       "bytes": 47562,
       "repo": "Writerslogic/onrecord-ca-housing",
-      "sha256": "ccd53aab99c212ff1950969deff08e799da361c28d9228749359493f7cec8863",
+      "sha256": "ec3bd5d40e4941c1a9dab5a23baf3c2978f0f9f95909a6016e5617753e164248",
       "status": "validated_update",
       "table": "rhna_progress_6th_cycle",
       "url": "https://publish.data.ca.gov/dataset/ff082e96-72f7-4443-9747-8b8dadc15671/resource/1e80a9cf-724c-432d-8374-e9708a6a92dc/download/rhna_progress_6.csv"
     },
     {
-      "bytes": 24370615,
-      "reason": "Repository growth budget reached",
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-ca-housing",
-      "sha256": "371410e4a8ab5b07c1c203bfee57f268c49aa7964e4b8b73330e658567d42414",
       "status": "budget_deferred",
       "table": "city_rental_unit_business_tax_accounts",
       "url": "https://seshat.datasd.org/rtax_accounts/rtax_accounts_datasd.csv"
     },
     {
-      "bytes": 91174900,
-      "reason": "Repository growth budget reached",
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-ca-housing",
-      "sha256": "6b49a8b84a07a5dfa7ce4fbf485a57bd3b910b77f73a060a350ae004e0393642",
       "status": "budget_deferred",
       "table": "apr_table_a_housing_applications",
       "url": "https://publish.data.ca.gov/dataset/81b0841f-2802-403e-b48e-2ef4b751f77c/resource/c78b769d-cc02-4050-91ef-79ded665b5a8/download/tablea.csv"
@@ -329,304 +356,342 @@
       "url": "https://bythenumbers.sco.ca.gov/api/v3/views/rrtv-rsj9/export.csv"
     },
     {
+      "bytes": 635,
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "snapshot_sha256": "c814ba49fd2e62c0e347b37548d04d8625dbba8e89ff855c0cf204b7f1a9bd6e",
-      "status": "publisher_not_modified",
+      "sha256": "c814ba49fd2e62c0e347b37548d04d8625dbba8e89ff855c0cf204b7f1a9bd6e",
+      "status": "bytes_unchanged",
       "table": "call_dispositions",
       "url": "https://seshat.datasd.org/police_calls_for_service/pd_dispo_codes_datasd.csv"
     },
     {
+      "bytes": 2259,
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "snapshot_sha256": "53071e03cd8eb79e187561e72ca8970d1d762934121bd4db3e21a104ead1b961",
-      "status": "publisher_not_modified",
+      "sha256": "53071e03cd8eb79e187561e72ca8970d1d762934121bd4db3e21a104ead1b961",
+      "status": "bytes_unchanged",
       "table": "police_beats",
       "url": "https://seshat.datasd.org/gis_police_beats/pd_beat_codes_list_datasd.csv"
     },
     {
+      "bytes": 9063,
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "snapshot_sha256": "5ae6fea42ba88c6ff1c2f096e6143c95b99321050e565abcb1ac97a3e6d7a51c",
-      "status": "publisher_not_modified",
+      "sha256": "5ae6fea42ba88c6ff1c2f096e6143c95b99321050e565abcb1ac97a3e6d7a51c",
+      "status": "bytes_unchanged",
       "table": "call_types",
       "url": "https://seshat.datasd.org/police_calls_for_service/pd_cfs_calltypes_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "service_reports",
       "url": "https://seshat.datasd.org/get_it_done_reports/get_it_done_requests_closed_2016_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "fire_ems_incidents",
       "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2007_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "fire_ems_incidents",
       "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2009_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "fire_ems_incidents",
       "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2008_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "fire_ems_incidents",
       "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2010_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "fire_ems_incidents",
       "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2011_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "fire_ems_incidents",
       "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2012_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "fire_ems_incidents",
       "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2013_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "snapshot_sha256": "b09641528b14217d270c21c1583956682b1b35e99afffd11353c5314fd9fbd14",
-      "status": "publisher_not_modified",
+      "status": "budget_deferred",
       "table": "fire_ems_incidents",
       "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2026_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "fire_ems_incidents",
       "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2014_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "fire_ems_incidents",
       "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2015_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "fire_ems_incidents",
       "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2016_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "fire_ems_incidents",
       "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2020_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "fire_ems_incidents",
       "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2018_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "fire_ems_incidents",
       "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2017_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "fire_ems_incidents",
       "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2019_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "fire_ems_incidents",
       "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2021_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "fire_ems_incidents",
       "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2022_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "fire_ems_incidents",
       "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2025_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "fire_ems_incidents",
       "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2023_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "fire_ems_incidents",
       "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2024_datasd.csv"
     },
     {
-      "bytes": 31528318,
-      "reason": "Repository growth budget reached",
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "sha256": "fb41dc2c63b7d74383f2600bf9c68a7748e058a49b6ff105fc454148c0a336ac",
       "status": "budget_deferred",
       "table": "service_reports",
       "url": "https://seshat.datasd.org/get_it_done_reports/get_it_done_requests_open_datasd.csv"
     },
     {
-      "bytes": 39446710,
-      "reason": "Repository growth budget reached",
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "sha256": "3e3e768e51f6a34b7842ef682c20bcbc79a71be439c24b4efbaf08ee7a50b4b2",
       "status": "budget_deferred",
       "table": "police_calls",
       "url": "https://seshat.datasd.org/police_calls_for_service/pd_calls_for_service_2026_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "police_calls",
       "url": "https://seshat.datasd.org/police_calls_for_service/pd_calls_for_service_2025_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "police_calls",
       "url": "https://seshat.datasd.org/police_calls_for_service/pd_calls_for_service_2023_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "service_reports",
       "url": "https://seshat.datasd.org/get_it_done_reports/get_it_done_requests_closed_2017_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "police_calls",
       "url": "https://seshat.datasd.org/police_calls_for_service/pd_calls_for_service_2022_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "police_calls",
       "url": "https://seshat.datasd.org/police_calls_for_service/pd_calls_for_service_2020_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "police_calls",
       "url": "https://seshat.datasd.org/police_calls_for_service/pd_calls_for_service_2021_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "police_calls",
       "url": "https://seshat.datasd.org/police_calls_for_service/pd_calls_for_service_2018_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "police_calls",
       "url": "https://seshat.datasd.org/police_calls_for_service/pd_calls_for_service_2016_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "police_calls",
       "url": "https://seshat.datasd.org/police_calls_for_service/pd_calls_for_service_2017_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "police_calls",
       "url": "https://seshat.datasd.org/police_calls_for_service/pd_calls_for_service_2019_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "service_reports",
       "url": "https://seshat.datasd.org/get_it_done_reports/get_it_done_requests_closed_2018_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "police_calls",
       "url": "https://seshat.datasd.org/police_calls_for_service/pd_calls_for_service_2015_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "police_calls",
       "url": "https://seshat.datasd.org/police_calls_for_service/pd_calls_for_service_2024_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "service_reports",
       "url": "https://seshat.datasd.org/get_it_done_reports/get_it_done_requests_closed_2020_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "service_reports",
       "url": "https://seshat.datasd.org/get_it_done_reports/get_it_done_requests_closed_2019_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "service_reports",
       "url": "https://seshat.datasd.org/get_it_done_reports/get_it_done_requests_closed_2022_datasd.csv"
     },
     {
-      "bytes": 127760811,
-      "reason": "Repository growth budget reached",
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "sha256": "0de1e5598524c6dae4fca8903448cc74e59dc8df1325df7e2624ab6534463955",
       "status": "budget_deferred",
       "table": "service_reports",
       "url": "https://seshat.datasd.org/get_it_done_reports/get_it_done_requests_closed_2026_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "service_reports",
       "url": "https://seshat.datasd.org/get_it_done_reports/get_it_done_requests_closed_2021_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "service_reports",
       "url": "https://seshat.datasd.org/get_it_done_reports/get_it_done_requests_closed_2025_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "service_reports",
       "url": "https://seshat.datasd.org/get_it_done_reports/get_it_done_requests_closed_2023_datasd.csv"
     },
     {
+      "reason": "Source exceeds the file budget",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "service_reports",
       "url": "https://seshat.datasd.org/get_it_done_reports/get_it_done_requests_closed_2024_datasd.csv"
     },
     {
+      "bytes": 14600,
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "snapshot_sha256": "110922162aeaaf3654ee0017d97dcf53e67c46eae2b7eb5f99481f80490c1373",
-      "status": "publisher_not_modified",
+      "sha256": "110922162aeaaf3654ee0017d97dcf53e67c46eae2b7eb5f99481f80490c1373",
+      "status": "bytes_unchanged",
       "table": "hate_crimes",
       "url": "https://seshat.datasd.org/hate_crimes/hate_crimes_datasd.csv"
     },
@@ -634,28 +699,28 @@
       "bytes": 620849,
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
       "sha256": "4286afd97f4923f4c181bcc7a3068228d4de63b24d589602a9aae021cfd6f825",
-      "status": "validated_update",
+      "status": "bytes_unchanged",
       "table": "police_stop_seizure_basis",
       "url": "https://seshat.datasd.org/police_ripa_prop_seize_basis/ripa_prop_seize_basis_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "snapshot_sha256": "5a6c820658a4b03a99fab4fc504cc8e1a5118e088ae7769895e5f385838940ee",
-      "status": "publisher_not_modified",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2026_part2_datasd.csv"
     },
     {
-      "bytes": 12423096,
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "sha256": "ce884b8943db296a9181c086c6c5583896fd4173a450116e7f91dae2ee3c7780",
-      "status": "validated_update",
+      "status": "budget_deferred",
       "table": "traffic_collisions",
       "url": "https://seshat.datasd.org/traffic_collisions/pd_collisions_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2020_part1_datasd.csv"
     },
@@ -667,201 +732,233 @@
       "url": "https://seshat.datasd.org/police_nibrs/pd_nibrs_2026_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2012_part1_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2020_part2_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2013_part1_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2012_part2_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2024_part1_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2023_part1_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2015_part1_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "police_offenses",
       "url": "https://seshat.datasd.org/police_nibrs/pd_nibrs_2025_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2014_part1_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2022_part2_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2023_part2_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2025_part2_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2014_part2_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2025_part1_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "police_offenses",
       "url": "https://seshat.datasd.org/police_nibrs/pd_nibrs_2023_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "police_offenses",
       "url": "https://seshat.datasd.org/police_nibrs/pd_nibrs_2024_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2024_part2_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "police_offenses",
       "url": "https://seshat.datasd.org/police_nibrs/pd_nibrs_2022_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2013_part2_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2019_part1_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "police_offenses",
       "url": "https://seshat.datasd.org/police_nibrs/pd_nibrs_2020_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2018_part2_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2021_part1_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2016_part1_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2018_part1_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "police_offenses",
       "url": "https://seshat.datasd.org/police_nibrs/pd_nibrs_2021_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2021_part2_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2017_part1_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2019_part2_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2022_part1_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2017_part2_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "snapshot_sha256": "c56f17900eda033af00c9d44eb76a17c49253dd8d33d38d4004cc1f7eab73103",
-      "status": "publisher_not_modified",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2026_part1_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2016_part2_datasd.csv"
     },
@@ -873,8 +970,9 @@
       "url": "https://seshat.datasd.org/traffic_collision_details/pd_collisions_details_datasd.csv"
     },
     {
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "status": "historical_recheck_next_month",
+      "status": "budget_deferred",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2015_part2_datasd.csv"
     },
@@ -900,73 +998,82 @@
       "url": "https://seshat.datasd.org/police_ripa_stops/ripa_stops_datasd.csv"
     },
     {
+      "bytes": 635,
       "repo": "Writerslogic/onrecord-san-diego-snapshots",
-      "snapshot_sha256": "c814ba49fd2e62c0e347b37548d04d8625dbba8e89ff855c0cf204b7f1a9bd6e",
-      "status": "publisher_not_modified",
+      "sha256": "c814ba49fd2e62c0e347b37548d04d8625dbba8e89ff855c0cf204b7f1a9bd6e",
+      "status": "bytes_unchanged",
       "table": "call_dispositions",
       "url": "https://seshat.datasd.org/police_calls_for_service/pd_dispo_codes_datasd.csv"
     },
     {
+      "bytes": 2259,
       "repo": "Writerslogic/onrecord-san-diego-snapshots",
-      "snapshot_sha256": "53071e03cd8eb79e187561e72ca8970d1d762934121bd4db3e21a104ead1b961",
-      "status": "publisher_not_modified",
+      "sha256": "53071e03cd8eb79e187561e72ca8970d1d762934121bd4db3e21a104ead1b961",
+      "status": "bytes_unchanged",
       "table": "police_beats",
       "url": "https://seshat.datasd.org/gis_police_beats/pd_beat_codes_list_datasd.csv"
     },
     {
+      "bytes": 9063,
       "repo": "Writerslogic/onrecord-san-diego-snapshots",
-      "snapshot_sha256": "5ae6fea42ba88c6ff1c2f096e6143c95b99321050e565abcb1ac97a3e6d7a51c",
-      "status": "publisher_not_modified",
+      "sha256": "5ae6fea42ba88c6ff1c2f096e6143c95b99321050e565abcb1ac97a3e6d7a51c",
+      "status": "bytes_unchanged",
       "table": "call_types",
       "url": "https://seshat.datasd.org/police_calls_for_service/pd_cfs_calltypes_datasd.csv"
     },
     {
+      "bytes": 14600,
       "repo": "Writerslogic/onrecord-san-diego-snapshots",
-      "snapshot_sha256": "110922162aeaaf3654ee0017d97dcf53e67c46eae2b7eb5f99481f80490c1373",
-      "status": "publisher_not_modified",
+      "sha256": "110922162aeaaf3654ee0017d97dcf53e67c46eae2b7eb5f99481f80490c1373",
+      "status": "bytes_unchanged",
       "table": "hate_crimes",
       "url": "https://seshat.datasd.org/hate_crimes/hate_crimes_datasd.csv"
     },
     {
+      "bytes": 38081,
       "repo": "Writerslogic/onrecord-san-diego-snapshots",
-      "snapshot_sha256": "9ff7cb4f02c5676960b39813a0d644eb3365de5180765d5adf3f7ca5badb4dce",
-      "status": "publisher_not_modified",
+      "sha256": "9ff7cb4f02c5676960b39813a0d644eb3365de5180765d5adf3f7ca5badb4dce",
+      "status": "bytes_unchanged",
       "table": "budget_funds",
       "url": "https://seshat.datasd.org/funds_city_budget/budget_reference_funds_datasd.csv"
     },
     {
+      "bytes": 92285,
       "repo": "Writerslogic/onrecord-san-diego-snapshots",
-      "snapshot_sha256": "d2151cfc77f00139c7f8f47711a45323165e0f6bba413217c0493f1e2e1af7a1",
-      "status": "publisher_not_modified",
+      "sha256": "7261b260f0a69f32d02ea4acea6d6840d504f534bdf7cea2bb3e394749c69305",
+      "status": "validated_update",
       "table": "city_parcels",
       "url": "https://seshat.datasd.org/city_owned_properties_parcels/city_property_parcels_datasd.csv"
     },
     {
-      "bytes": 154951,
+      "bytes": 155067,
       "repo": "Writerslogic/onrecord-san-diego-snapshots",
-      "sha256": "156f16a27f2937b991392b889dc8291f76dd910fa17ae6be6b5bdbd0dbd143bf",
+      "sha256": "49e4a3dad7a08b2b54eff38c44bcccb450f47748681db1194ac872c23130f695",
       "status": "validated_update",
       "table": "city_leases",
       "url": "https://seshat.datasd.org/city_owned_properties_leases/city_property_leases_datasd.csv"
     },
     {
+      "bytes": 194159,
       "repo": "Writerslogic/onrecord-san-diego-snapshots",
-      "snapshot_sha256": "6a66ca1c680a11fbd3337beeafb4851cc9f3fc73e5a875108d1b5512d7204828",
-      "status": "publisher_not_modified",
+      "sha256": "6a66ca1c680a11fbd3337beeafb4851cc9f3fc73e5a875108d1b5512d7204828",
+      "status": "bytes_unchanged",
       "table": "budget_accounts",
       "url": "https://seshat.datasd.org/accounts_city_budget/budget_reference_accounts_datasd.csv"
     },
     {
+      "bytes": 327298,
       "repo": "Writerslogic/onrecord-san-diego-snapshots",
-      "snapshot_sha256": "1874377ce0c49bb0127b3ce41809a1f98752dc07ec0589ac3276147d04e25d61",
-      "status": "publisher_not_modified",
+      "sha256": "1874377ce0c49bb0127b3ce41809a1f98752dc07ec0589ac3276147d04e25d61",
+      "status": "bytes_unchanged",
       "table": "capital_budget",
       "url": "https://seshat.datasd.org/cip_fy_budget/budget_capital_fy_datasd.csv"
     },
     {
+      "bytes": 353307,
       "repo": "Writerslogic/onrecord-san-diego-snapshots",
-      "snapshot_sha256": "fa3bfecc363f23cf7380484778b687f34641b9df76e91a0e467affcf12fe04d6",
-      "status": "publisher_not_modified",
+      "sha256": "fa3bfecc363f23cf7380484778b687f34641b9df76e91a0e467affcf12fe04d6",
+      "status": "bytes_unchanged",
       "table": "budget_departments",
       "url": "https://seshat.datasd.org/departments_city_budget/budget_reference_depts_datasd.csv"
     },
@@ -974,30 +1081,29 @@
       "bytes": 620849,
       "repo": "Writerslogic/onrecord-san-diego-snapshots",
       "sha256": "4286afd97f4923f4c181bcc7a3068228d4de63b24d589602a9aae021cfd6f825",
-      "status": "validated_update",
+      "status": "bytes_unchanged",
       "table": "police_stop_seizure_basis",
       "url": "https://seshat.datasd.org/police_ripa_prop_seize_basis/ripa_prop_seize_basis_datasd.csv"
     },
     {
+      "bytes": 882880,
       "repo": "Writerslogic/onrecord-san-diego-snapshots",
-      "snapshot_sha256": "dc776b34b1b303b6e0930dfba5c69b01df9c6b6410eec8c43a11d1d8373c370a",
-      "status": "publisher_not_modified",
+      "sha256": "b26e44d48145379307797a91782aa5a1b06ffacffd244a07c554a3dd82fd1ecf",
+      "status": "validated_update",
       "table": "city_properties",
       "url": "https://seshat.datasd.org/city_owned_properties/city_property_details_datasd.csv"
     },
     {
-      "bytes": 12423096,
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-snapshots",
-      "sha256": "ce884b8943db296a9181c086c6c5583896fd4173a450116e7f91dae2ee3c7780",
-      "status": "validated_update",
+      "status": "budget_deferred",
       "table": "traffic_collisions",
       "url": "https://seshat.datasd.org/traffic_collisions/pd_collisions_datasd.csv"
     },
     {
-      "bytes": 31528318,
+      "reason": "Response exceeds the byte limit",
       "repo": "Writerslogic/onrecord-san-diego-snapshots",
-      "sha256": "fb41dc2c63b7d74383f2600bf9c68a7748e058a49b6ff105fc454148c0a336ac",
-      "status": "validated_update",
+      "status": "budget_deferred",
       "table": "service_reports",
       "url": "https://seshat.datasd.org/get_it_done_reports/get_it_done_requests_open_datasd.csv"
     },
@@ -1023,23 +1129,26 @@
       "url": "https://seshat.datasd.org/police_ripa_stop_reason/ripa_stop_reason_datasd.csv"
     },
     {
+      "bytes": 63825383,
       "repo": "Writerslogic/onrecord-san-diego-snapshots",
-      "snapshot_sha256": "4ad8a734cb351a7ccae7939ea9c8076cf7e30a4d4f2a8c10f45852cb042c5fe5",
-      "status": "publisher_not_modified",
+      "sha256": "4ad8a734cb351a7ccae7939ea9c8076cf7e30a4d4f2a8c10f45852cb042c5fe5",
+      "status": "bytes_unchanged",
       "table": "budget_adopted",
       "url": "https://seshat.datasd.org/operating_budget/budget_operating_datasd.csv"
     },
     {
+      "bytes": 66116235,
       "repo": "Writerslogic/onrecord-san-diego-snapshots",
-      "snapshot_sha256": "872c99403fad3d6f8dc92018ea0da1afb66d36094f397b8c681d5842bb18afe2",
-      "status": "publisher_not_modified",
+      "sha256": "872c99403fad3d6f8dc92018ea0da1afb66d36094f397b8c681d5842bb18afe2",
+      "status": "bytes_unchanged",
       "table": "capital_actuals",
       "url": "https://seshat.datasd.org/cip_fy_actuals/actuals_capital_fy_datasd.csv"
     },
     {
+      "bytes": 69104357,
       "repo": "Writerslogic/onrecord-san-diego-snapshots",
-      "snapshot_sha256": "53cfc7488c40c2d3b654c64ba8599bc11a4086fa5efe403371c38eff78dd2143",
-      "status": "publisher_not_modified",
+      "sha256": "53cfc7488c40c2d3b654c64ba8599bc11a4086fa5efe403371c38eff78dd2143",
+      "status": "bytes_unchanged",
       "table": "budget_actuals",
       "url": "https://seshat.datasd.org/operating_actuals/actuals_operating_datasd.csv"
     },
@@ -1114,9 +1223,9 @@
   "upstream_candidates": [
     {
       "action": "review_for_reuse_or_contribution",
-      "commit": "9c5fa7dcbdd7961a72deeb8f38281d4cea4d7d11",
+      "commit": "593250dffffb887e2448e2f0a7c41ef1aa94079a",
       "fit": "Current successor to san-diego-council; assess primary-source document links, coverage and source-ID corrections. Follow upstream build scripts and schema rather than create a competing council dataset.",
-      "last_modified": "2026-11-23T14:09:46.000Z",
+      "last_modified": "2026-11-30T14:09:48.000Z",
       "licence_tags": [
         "license:cc0-1.0"
       ],
@@ -1124,9 +1233,9 @@
     },
     {
       "action": "review_for_reuse_or_contribution",
-      "commit": "492fc9083f2674118193a47637d5761910a4d0e8",
+      "commit": "b0bf7ad62ad959aea2945b9f4dabc585f7bc02ec",
       "fit": "CC0 statewide county-board tables include San Diego; assess original San Diego reader, grant/agreement identifiers and provenance before proposing changes.",
-      "last_modified": "2026-11-23T15:05:57.000Z",
+      "last_modified": "2026-11-30T15:05:55.000Z",
       "licence_tags": [
         "license:cc0-1.0"
       ],
@@ -1134,9 +1243,9 @@
     },
     {
       "action": "review_for_reuse_or_contribution",
-      "commit": "8de22e65f43cfe5095d3445b490a6265fabd020c",
+      "commit": "1e5e48dacad78df9c31c1718c1e37049e7f6dbbc",
       "fit": "Local ordinance corpus: assess citations, effective dates, amendments and source-link corrections; licence must be verified.",
-      "last_modified": "2026-11-22T14:06:26.000Z",
+      "last_modified": "2026-11-29T14:01:07.000Z",
       "licence_tags": [],
       "repo": "chrissoria/san-diego-ordinances"
     },
