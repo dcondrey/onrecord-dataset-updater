@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-21T21:18:05.430699Z",
-  "downloaded_bytes": 378280514,
-  "elapsed_seconds": 61.39,
+  "checked_at": "2026-12-28T22:59:17.774237Z",
+  "downloaded_bytes": 381732589,
+  "elapsed_seconds": 60.02,
   "packs": [
     {
-      "commit": "3776b6cdd51fd1425f218480769cf840ea0d9156",
+      "commit": "8e8a372f2a7f1b61c2bca2a36a8f2e28816f795b",
       "repo": "Writerslogic/onrecord-san-diego-money",
       "status": "published",
       "updated_sources": 1
@@ -23,7 +23,7 @@
       "updated_sources": 0
     },
     {
-      "commit": "db5a9b2845afacafc31e808229dda8e00eb67531",
+      "commit": "ff41391d67b030075ee6c593c897e633e3258365",
       "discovery_warning": "Publisher crawling policy disallows retrieval",
       "repo": "Writerslogic/onrecord-ca-housing",
       "status": "published",
@@ -42,13 +42,13 @@
       "updated_sources": 0
     },
     {
-      "commit": "a250d480362b7cb8fcbc9e0228de28145ca65eb4",
+      "commit": "a982f530f46d7f0f06bc460be59554cbacbf660f",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
       "status": "published",
-      "updated_sources": 3
+      "updated_sources": 2
     },
     {
-      "commit": "8d18113386228950765fb46396eaf2e7627253da",
+      "commit": "52963327292d90f479b8b4f553a1a6806340b9ce",
       "repo": "Writerslogic/onrecord-san-diego-snapshots",
       "status": "published",
       "updated_sources": 2
@@ -77,9 +77,9 @@
       "url": "https://seshat.datasd.org/city_owned_properties_parcels/city_property_parcels_datasd.csv"
     },
     {
-      "bytes": 155048,
+      "bytes": 157241,
       "repo": "Writerslogic/onrecord-san-diego-money",
-      "sha256": "0206602363a2cfd48764e2e8d59b235e45a30bf1bfbfb71e7fb2d766b3d34b14",
+      "sha256": "9e9f7d4ec021fa59ca1fa77cf5f7b185c3b5d87444f9d4120e9f3a79ef2afc39",
       "status": "validated_update",
       "table": "city_leases",
       "url": "https://seshat.datasd.org/city_owned_properties_leases/city_property_leases_datasd.csv"
@@ -211,10 +211,10 @@
       "url": "https://files.hudexchange.info/resources/documents/System-Performance-Measures-Data.xlsx"
     },
     {
-      "bytes": 21217945,
+      "bytes": 21479009,
       "reason": "Repository growth budget reached",
       "repo": "Writerslogic/onrecord-san-diego-capacity",
-      "sha256": "35bb4ac5842dba0fe16614c05241385fcc50bc8ef40185215f05028ea9f21edb",
+      "sha256": "de4b1b559785ec455959704f238fd95edca1edf2f47c4c426449de1027df5f72",
       "status": "budget_deferred",
       "table": "approvals_closed",
       "url": "https://seshat.datasd.org/development_permits/approvals_closed_2026_datasd.csv"
@@ -232,19 +232,19 @@
       "url": "https://seshat.datasd.org/development_permits/approvals_closed_2025_datasd.csv"
     },
     {
-      "bytes": 25839137,
+      "bytes": 26151066,
       "reason": "Repository growth budget reached",
       "repo": "Writerslogic/onrecord-san-diego-capacity",
-      "sha256": "b5cdc46ad6f34177383b9f16b8e2a08949b4f73ed175a199583752f2b38b79b9",
+      "sha256": "b6f95abf78831190d2b1e286a7db69d849cc14239fbda9b585ea157bd483224f",
       "status": "budget_deferred",
       "table": "approvals_issued",
       "url": "https://seshat.datasd.org/development_permits/approvals_issued_2026_datasd.csv"
     },
     {
-      "bytes": 29629000,
+      "bytes": 30058272,
       "reason": "Repository growth budget reached",
       "repo": "Writerslogic/onrecord-san-diego-capacity",
-      "sha256": "893072fc2d3f350900b263832628a8cb160e229b758b88260fb4fc1da6d50521",
+      "sha256": "9b379f2c01cff42fe9af25b4709957af0dd31c1189aaa96d88267fb39334ea47",
       "status": "budget_deferred",
       "table": "approvals_created",
       "url": "https://seshat.datasd.org/development_permits/approvals_created_2026_datasd.csv"
@@ -274,35 +274,35 @@
       "url": "https://seshat.datasd.org/development_permits/approvals_created_2025_datasd.csv"
     },
     {
-      "bytes": 44476,
+      "bytes": 44475,
       "repo": "Writerslogic/onrecord-ca-housing",
-      "sha256": "5ec4339546c1109dd74598d7e1463a9b102422a166a3859b0638110274f091d8",
+      "sha256": "46202a3d68bfd9956c102b6bbc4959a874488088051fabea8b3c87362696f89e",
       "status": "validated_update",
       "table": "rhna_progress_5th_cycle",
       "url": "https://publish.data.ca.gov/dataset/ff082e96-72f7-4443-9747-8b8dadc15671/resource/cff0bc49-dd85-43a1-b1d5-1cfa7cf1ae22/download/rhna_progress_5.csv"
     },
     {
-      "bytes": 47568,
+      "bytes": 47573,
       "repo": "Writerslogic/onrecord-ca-housing",
-      "sha256": "c87ae87a609250f50bea877c042cf643bd1e7540c1e5db68d06503c3562bc581",
+      "sha256": "e9f1bddba2bded9156eaf3352e232caf1311bc8a9ef6f29d4779ba5b829b8661",
       "status": "validated_update",
       "table": "rhna_progress_6th_cycle",
       "url": "https://publish.data.ca.gov/dataset/ff082e96-72f7-4443-9747-8b8dadc15671/resource/1e80a9cf-724c-432d-8374-e9708a6a92dc/download/rhna_progress_6.csv"
     },
     {
-      "bytes": 24382735,
+      "bytes": 24379923,
       "reason": "Repository growth budget reached",
       "repo": "Writerslogic/onrecord-ca-housing",
-      "sha256": "cb9f3336c7dfee2f6e9c239e14b4b27067a1f639897d0a6bce5b7db633e6fa77",
+      "sha256": "8e9eb37aeb258535ae252304913190b6fa6e2f256bc1fff14a50ae819a7dce71",
       "status": "budget_deferred",
       "table": "city_rental_unit_business_tax_accounts",
       "url": "https://seshat.datasd.org/rtax_accounts/rtax_accounts_datasd.csv"
     },
     {
-      "bytes": 91887909,
+      "bytes": 91939214,
       "reason": "Repository growth budget reached",
       "repo": "Writerslogic/onrecord-ca-housing",
-      "sha256": "50c07351b2c6de676611a3b5bb4582ba19a8c86627009a80efdd6bf388f04b79",
+      "sha256": "eca97845061cb6682208b7674d1da28ac6c90d0fb9e53742a48a2adf864d8775",
       "status": "budget_deferred",
       "table": "apr_table_a_housing_applications",
       "url": "https://publish.data.ca.gov/dataset/81b0841f-2802-403e-b48e-2ef4b751f77c/resource/c78b769d-cc02-4050-91ef-79ded665b5a8/download/tablea.csv"
@@ -477,19 +477,19 @@
       "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2024_datasd.csv"
     },
     {
-      "bytes": 32003142,
+      "bytes": 32121924,
       "reason": "Repository growth budget reached",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "sha256": "c8140343366f2e8ada896111ce139d0222aa6c95d38e8b725cab596f9d2f08c0",
+      "sha256": "8c51c51efbfa5f0b1f7370ae448c39855fba0b7cd54b016eda6251eef9bc40ca",
       "status": "budget_deferred",
       "table": "service_reports",
       "url": "https://seshat.datasd.org/get_it_done_reports/get_it_done_requests_open_datasd.csv"
     },
     {
-      "bytes": 42568198,
+      "bytes": 43272996,
       "reason": "Repository growth budget reached",
       "repo": "Writerslogic/onrecord-san-diego-reports",
-      "sha256": "eef049bc746220f57ace01bc6e170b6c7b33679db530b4840c6085db01c28e2d",
+      "sha256": "bab94bf887b241a7f67fd7dadddec53a1dd85342cd4de95c6a6b933ce13118e4",
       "status": "budget_deferred",
       "table": "police_calls",
       "url": "https://seshat.datasd.org/police_calls_for_service/pd_calls_for_service_2026_datasd.csv"
@@ -645,9 +645,9 @@
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2026_part2_datasd.csv"
     },
     {
-      "bytes": 12516954,
+      "bytes": 12535971,
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "sha256": "f770186642caf73efab9e0ce5f1fe108799edd213631bc3c11f352fe2afc9322",
+      "sha256": "80a8485f65166ba7cecac90ad36f5a7406d89e65863716da249470897fb0a8ea",
       "status": "validated_update",
       "table": "traffic_collisions",
       "url": "https://seshat.datasd.org/traffic_collisions/pd_collisions_datasd.csv"
@@ -659,9 +659,9 @@
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2020_part1_datasd.csv"
     },
     {
-      "bytes": 29542728,
+      "bytes": 30063278,
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "sha256": "8fb8bb1e28904026ff7d47b15f12476e0dc1c377fbd3f53984447c8a4d2df99b",
+      "sha256": "326535365df78d2e15ef5a9319747cc005d5a5e53e00f1762ddb9331ae20eb05",
       "status": "validated_update",
       "table": "police_offenses",
       "url": "https://seshat.datasd.org/police_nibrs/pd_nibrs_2026_datasd.csv"
@@ -853,10 +853,9 @@
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2017_part2_datasd.csv"
     },
     {
-      "bytes": 35261810,
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
-      "sha256": "77b6d39b0b0150266eb6d0d6efa643fe0ece9efed7b8ef919f1fb6c2598dfaec",
-      "status": "validated_update",
+      "snapshot_sha256": "77b6d39b0b0150266eb6d0d6efa643fe0ece9efed7b8ef919f1fb6c2598dfaec",
+      "status": "publisher_not_modified",
       "table": "parking_citations",
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2026_part1_datasd.csv"
     },
@@ -867,8 +866,10 @@
       "url": "https://seshat.datasd.org/parking_citations/parking_citations_2016_part2_datasd.csv"
     },
     {
-      "reason": "Response exceeds the byte limit",
+      "bytes": 36216225,
+      "reason": "Converted data exceeds the growth limit",
       "repo": "Writerslogic/onrecord-san-diego-enforcement",
+      "sha256": "c8f05ff898aa6d1e62405fb2d6e72fb865245824539f11043edf6dcbf54ac237",
       "status": "budget_deferred",
       "table": "traffic_collision_people",
       "url": "https://seshat.datasd.org/traffic_collision_details/pd_collisions_details_datasd.csv"
@@ -943,9 +944,9 @@
       "url": "https://seshat.datasd.org/city_owned_properties_parcels/city_property_parcels_datasd.csv"
     },
     {
-      "bytes": 155048,
+      "bytes": 157241,
       "repo": "Writerslogic/onrecord-san-diego-snapshots",
-      "sha256": "0206602363a2cfd48764e2e8d59b235e45a30bf1bfbfb71e7fb2d766b3d34b14",
+      "sha256": "9e9f7d4ec021fa59ca1fa77cf5f7b185c3b5d87444f9d4120e9f3a79ef2afc39",
       "status": "validated_update",
       "table": "city_leases",
       "url": "https://seshat.datasd.org/city_owned_properties_leases/city_property_leases_datasd.csv"
@@ -986,25 +987,27 @@
       "url": "https://seshat.datasd.org/city_owned_properties/city_property_details_datasd.csv"
     },
     {
-      "bytes": 12516954,
+      "bytes": 12535971,
       "repo": "Writerslogic/onrecord-san-diego-snapshots",
-      "sha256": "f770186642caf73efab9e0ce5f1fe108799edd213631bc3c11f352fe2afc9322",
+      "sha256": "80a8485f65166ba7cecac90ad36f5a7406d89e65863716da249470897fb0a8ea",
       "status": "validated_update",
       "table": "traffic_collisions",
       "url": "https://seshat.datasd.org/traffic_collisions/pd_collisions_datasd.csv"
     },
     {
-      "bytes": 32003142,
-      "reason": "Converted data exceeds the growth limit",
+      "bytes": 32121924,
+      "reason": "Repository growth budget reached",
       "repo": "Writerslogic/onrecord-san-diego-snapshots",
-      "sha256": "c8140343366f2e8ada896111ce139d0222aa6c95d38e8b725cab596f9d2f08c0",
+      "sha256": "8c51c51efbfa5f0b1f7370ae448c39855fba0b7cd54b016eda6251eef9bc40ca",
       "status": "budget_deferred",
       "table": "service_reports",
       "url": "https://seshat.datasd.org/get_it_done_reports/get_it_done_requests_open_datasd.csv"
     },
     {
-      "reason": "Response exceeds the byte limit",
+      "bytes": 36216225,
+      "reason": "Repository growth budget reached",
       "repo": "Writerslogic/onrecord-san-diego-snapshots",
+      "sha256": "c8f05ff898aa6d1e62405fb2d6e72fb865245824539f11043edf6dcbf54ac237",
       "status": "budget_deferred",
       "table": "traffic_collision_people",
       "url": "https://seshat.datasd.org/traffic_collision_details/pd_collisions_details_datasd.csv"
@@ -1115,9 +1118,9 @@
   "upstream_candidates": [
     {
       "action": "review_for_reuse_or_contribution",
-      "commit": "8d48e1332d973350e7e55a3ebda8c55b1b5fb984",
+      "commit": "199bb66c8749c3bbd8275c2abafc710ac72695d1",
       "fit": "Current successor to san-diego-council; assess primary-source document links, coverage and source-ID corrections. Follow upstream build scripts and schema rather than create a competing council dataset.",
-      "last_modified": "2026-12-21T14:07:58.000Z",
+      "last_modified": "2026-12-28T14:08:15.000Z",
       "licence_tags": [
         "license:cc0-1.0"
       ],
@@ -1125,9 +1128,9 @@
     },
     {
       "action": "review_for_reuse_or_contribution",
-      "commit": "33713c2c258abfe9dd52cc356a3eb4c6c1307939",
+      "commit": "6062578f5900bd77408dcd8afab92125c313347d",
       "fit": "CC0 statewide county-board tables include San Diego; assess original San Diego reader, grant/agreement identifiers and provenance before proposing changes.",
-      "last_modified": "2026-12-21T15:36:06.000Z",
+      "last_modified": "2026-12-28T15:35:52.000Z",
       "licence_tags": [
         "license:cc0-1.0"
       ],
